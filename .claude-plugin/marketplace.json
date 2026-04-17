@@ -1,0 +1,41 @@
+{
+  "name": "strategy-ninjas-starter-kit",
+  "owner": {
+    "name": "Strategy Ninjas",
+    "email": "hello@thestrategyninjas.com"
+  },
+  "metadata": {
+    "description": "Four plug-and-play skills from Strategy Ninjas: humanize AI writing, turn raw notes into clean minutes, write LinkedIn posts in your voice, and draft email replies that sound like you.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "writer",
+      "source": "./plugins/writer",
+      "description": "Humanize AI-written text or polish your own writing without losing your voice.",
+      "category": "writing",
+      "tags": ["writing", "humanize", "polish", "editing"]
+    },
+    {
+      "name": "meeting-notes",
+      "source": "./plugins/meeting-notes",
+      "description": "Turn raw meeting notes or a transcript into a clean recap with decisions and action items.",
+      "category": "productivity",
+      "tags": ["meetings", "notes", "productivity", "action-items"]
+    },
+    {
+      "name": "quick-post",
+      "source": "./plugins/quick-post",
+      "description": "Turn a thought, link, or topic into a LinkedIn post in your voice.",
+      "category": "content",
+      "tags": ["linkedin", "social", "content", "writing"]
+    },
+    {
+      "name": "draft-reply",
+      "source": "./plugins/draft-reply",
+      "description": "Paste an email, get back a reply in your voice that addresses every point.",
+      "category": "productivity",
+      "tags": ["email", "writing", "communication"]
+    }
+  ]
+}

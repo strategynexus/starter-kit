@@ -1,0 +1,10 @@
+{
+  "name": "quick-post",
+  "version": "1.0.0",
+  "description": "Turn a thought, link, or topic into a LinkedIn post in your voice.",
+  "author": {
+    "name": "Strategy Ninjas"
+  },
+  "homepage": "https://thestrategyninjas.com",
+  "license": "MIT"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "draft-reply",
+  "version": "1.0.0",
+  "description": "Paste an email, get back a reply in your voice that addresses every point.",
+  "author": {
+    "name": "Strategy Ninjas"
+  },
+  "homepage": "https://thestrategyninjas.com",
+  "license": "MIT"
+}

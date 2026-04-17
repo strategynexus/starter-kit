@@ -1,0 +1,10 @@
+{
+  "name": "meeting-notes",
+  "version": "1.0.0",
+  "description": "Turn raw meeting notes or a transcript into a clean recap with decisions and action items.",
+  "author": {
+    "name": "Strategy Ninjas"
+  },
+  "homepage": "https://thestrategyninjas.com",
+  "license": "MIT"
+}

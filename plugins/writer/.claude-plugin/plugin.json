@@ -1,0 +1,10 @@
+{
+  "name": "writer",
+  "version": "1.0.0",
+  "description": "Humanize AI-written text or polish your own writing without losing your voice.",
+  "author": {
+    "name": "Strategy Ninjas"
+  },
+  "homepage": "https://thestrategyninjas.com",
+  "license": "MIT"
+}
